@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Onam Sadhya</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: 'Times New Roman', Times, serif;
+      }
+      .nav {
+        background-color: rgb(76, 194, 76);
+        color: white;
+        padding: 30px 20px;
+        text-align: center;
+      }
+      .dish-card {
+        border-radius: 250px;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        cursor: grab;
+      }
+      .dish-card img {
+        object-fit: cover;
+        width: 100%;
+        height: 120px;
+        background: rgb(76, 194, 76);
+      }
+      /* Sidebar */
+      .sidebar {
+        height: 100vh;
+        overflow-y: auto;
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 300px;
+        background: white;
+        border-right: 2px solid #ddd;
+        padding: 15px;
+      }
+      .main-content {
+        margin-left: 320px;
+        padding: 20px;
+        background-image: url("./images/maveli-removebg-preview.png");
+        background-repeat: no-repeat;
+        background-position: right;
+      }
+      #leaf {
+        position: relative;
+        width: 700px;
+        height: 400px;
+        margin: auto;
+        background-image: url("./images/Sadhya-ila.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+      }
+      .dropped {
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        object-fit: contain;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="nav">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Upc00_Onam</h1>
+        <h3 class="mb-3 fw-6">
+          <h2
+            class="text-center my-4"
+            style="
+              font-family: 'Poppins', sans-serif;
+              font-weight: 700;
+              text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); ">
+            Celebrate Onam with a Grand Sadhya Feast 🌿🍛
+          </h2>
+        </h3>
+      </div>
+    </section>
+
+    <div class="sidebar">
+      <h5 class="fw-bold mb-3">
+        <img
+          src="./images/upcode-removebg-preview.png"
+          alt=""
+          width="50px"
+        />Upco_Reciep
+      </h5>
+      <div class="accordion" id="menuAccordion">
+        <!-- Curries -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingCurries">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#curries"
+              aria-expanded="true"
+            >
+              Curries 🍲
+            </button>
+          </h2>
+          <div
+            id="curries"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#menuAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-2">
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/samb-removebg-preview (1).png"
+                      class="food"
+                      alt="Sambar"
+                      draggable="true"
+                    />
+                    <div class="card-body text-center"><h6>Sambar</h6></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/Aviyal-removebg-preview (1).png"
+                      class="food"
+                      alt="Avial"
+                      draggable="true"
+                    />
+                    <div class="card-body text-center"><h6>Avial</h6></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/kalan-feat-500x500-removebg-preview.png"
+                      class="food"
+                      alt="Kalan"
+                      draggable="true"
+                    />
+                    <div class="card-body text-center"><h6>Kalan</h6></div>
+                  </div>
+                </div>
+              
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/morucurry.-removebg-preview (1).png"
+                      class="food"
+                      alt="Moru"
+                      draggable="true"
+                    />
+                    <div class="card-body text-center"><h6>Moru Curry</h6></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/parippu-removebg-preview (1).png"
+                      class="food"
+                      alt="Parippu"
+                      draggable="true"
+                    />
+                    <div class="card-body text-center">
+                      <h6>Parippu Curry</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/R-removebg-preview.png"
+                      class="food"
+                      alt="Rasam"
+                      draggable="true"
+                    />
+                    <div class="card-body text-center"><h6>Rasam</h6></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/theeyal-removebg-preview.png"
+                      class="food"
+                      alt="Theeyal"
+                      draggable="true"
+                    />
+                    <div class="card-body text-center"><h6>Theeyal</h6></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/Olan.png"
+                      class="food"
+                      alt="Olan"
+                      draggable="true"
+                    />
+                    <div class="card-body text-center"><h6>Olan</h6></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+          <!-- Rice -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingCurries">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#Rice"
+              aria-expanded="true"
+            >
+              Matta Rice
+            </button>
+          </h2>
+          <div
+            id="curries"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#menuAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-2">
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/matta_rice-removebg-preview.png"
+                      width="800px"
+                      class="food"
+                      alt="rice"
+                      draggable="true"
+                    />
+                    <div class="card-body text-center"><h6>Rice</h6></div>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/red_rice-removebg-preview.png"
+                      width="800px"
+                      class="food"
+                      alt="rice"
+                      draggable="true"
+                    />
+                    <div class="card-body text-center"><h6>Red-Rice</h6></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upperies & Thoran -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingUpperies">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#upperies"
+              aria-expanded="false"
+            >
+              Upperies & Thoran
+            </button>
+          </h2>
+          <div
+            id="upperies"
+            class="accordion-collapse collapse"
+            data-bs-parent="#menuAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-2">
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/cabbage-removebg-preview.png"
+                      alt="Cabbage"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center">
+                      <h6>Cabbage Thoran</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/beans-2-removebg-preview.png"
+                      alt="Beans"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center">
+                      <h6>Beans Thoran</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/koottukari-recipe-1a-removebg-preview.png"
+                      alt="Koottu Curry"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center">
+                      <h6>Koottu Curry</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/erishery-removebg-preview.png"
+                      alt="Erishery"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center"><h6>Erishery</h6></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/Mango-pachadi-with-sugar-removebg-preview.png"
+                      alt="Pachadi"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center">
+                      <h6>Mango Pachadi</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/kichdi-removebg-preview.png"
+                      alt="Kichdi"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center"><h6>Kichdi</h6></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pickles & Sides -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingPickles">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#pickles"
+              aria-expanded="false"
+            >
+              Pickles & Sides
+            </button>
+          </h2>
+          <div
+            id="pickles"
+            class="accordion-collapse collapse"
+            data-bs-parent="#menuAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-2">
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/Mango-Pickle-removebg-preview.png"
+                      alt="Mango Pickle"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center">
+                      <h6>Mango Pickle</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/puli_Inji-removebg-preview.png"
+                      alt="Puli Inji"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center"><h6>Puli Inji</h6></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/Sharkara-Puratti-removebg-preview.png"
+                      alt="Sharkara Puratti"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center">
+                      <h6>Sharkara Puratti</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/Banana-Single-removebg-preview.png"
+                      alt="Pazham"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center"><h6>Pazham</h6></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/pappadam1-removebg-preview.png"
+                      alt="Pappadam"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center"><h6>Pappadam</h6></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dessert -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingDessert">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#dessert"
+              aria-expanded="false"
+            >
+              Dessert
+            </button>
+          </h2>
+          <div
+            id="dessert"
+            class="accordion-collapse collapse"
+            data-bs-parent="#menuAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-2">
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/ada-removebg-preview (1).png"
+                      alt="Payasam"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center"><h6>Ada-pradhaman</h6></div>
+                  </div>
+                </div>
+
+
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/paal-removebg-preview.png"
+                      alt="Payasam"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center"><h6>Paal-payasam</h6></div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="card dish-card">
+                    <img
+                      src="./images/semiya_payasam-removebg-preview.png"
+                      alt="Payasam"
+                      draggable="true"
+                      class="food"
+                    />
+                    <div class="card-body text-center"><h6>Semiya-Payasam</h6></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-content text-center">
+      <div id="leaf"></div>
+    </div>
+    <div class="text-center">
+      <button id="clearLeafBtn" class="btn btn-outline-danger">
+        Clear Leaf
+      </button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const leaf = document.getElementById("leaf");
+      const foods = document.querySelectorAll(".food");
+
+      foods.forEach((food) => {
+        food.addEventListener("dragstart", (e) => {
+          e.dataTransfer.setData("src", e.target.src);
+        });
+      });
+
+      leaf.addEventListener("dragover", (e) => e.preventDefault());
+
+      leaf.addEventListener("drop", (e) => {
+        e.preventDefault();
+        const src = e.dataTransfer.getData("src");
+        const x = e.offsetX - 30;
+        const y = e.offsetY - 30;
+
+        const img = document.createElement("img");
+        img.src = src;
+        img.className = "dropped";
+        img.style.left = x + "px";
+        img.style.top = y + "px";
+
+        leaf.appendChild(img);
+      });
+
+      const clearLeafBtn = document.getElementById("clearLeafBtn");
+      clearLeafBtn.addEventListener("click", () => {
+        leaf.innerHTML = "";
+      });
+    </script>
+  </body>
+</html>
